@@ -1,0 +1,223 @@
+
+body {
+  background-image: url(Algiers_Montage\ \(2\).png) ;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  font-family: "Righteous", sans-serif;
+}
+
+
+.algerie {
+  max-width: 1300px;
+  margin: 40px auto;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+
+.algerie input {
+  display: none;
+}
+
+
+.algerie label {
+  display: block;
+  background: #006400;
+  color: white;
+  padding: 15px 25px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-bottom: 2px solid #004d00;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.algerie label:hover {
+  background: #992b00;
+}
+
+
+.algerie label::after {
+  content: "▶";
+  float: right;
+  transition: transform 0.3s ease;
+}
+
+
+.algerie .content {
+  max-height: 0;
+  overflow: hidden;
+  background: #007a00;
+  color: #fff;
+  padding: 0 25px;
+  border-bottom: 2px solid #004d00;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+
+}
+
+
+.algerie input:checked + label + .content {
+  max-height: 400px;
+  padding: 20px 25px;
+}
+
+
+.algerie input:checked + label::after {
+  transform: rotate(90deg);
+}
+    
+    
+
+
+@media (max-width:480px){
+
+.description{
+
+    font-family:Righteous;
+     font-size:25px;
+
+}
+
+.Titre{
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-left: 300px;
+    
+}
+
+
+  
+
+}
+
+
+@media (min-width:480px)and(max-width:768px){
+.description{
+
+    font-family:Righteous;
+     font-size:25px;
+
+}
+
+.Titre{
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-left: 300px;
+    
+}
+.drapeau {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+   font-size: 35px;
+   padding-left: 300px;
+
+
+
+  
+
+}
+
+.algerie{
+  
+  margin: 40px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  padding-left: 300px;  
+  font-size: 18px;
+}
+
+
+
+
+}
+
+
+
+.Titre{
+display: flex;
+flex-direction: column;
+align-items: center;
+    
+}
+
+
+.menu {
+  border-radius: 50px;
+  position: fixed;
+   width: 0px;
+  
+
+}
+
+main {
+ 
+  margin-left: 50px;
+  width: 500px;
+  text-align: justify;
+}
+
+#hamburger {
+  
+  display: none;
+}
+
+#hamburger-logo {
+  
+  background: white;
+  width: 250px;
+  height: 50px;
+  display: block;
+  color: green;
+  
+  
+  text-align: right;
+  
+  transform: translateX(-198px);
+  padding: 10px;
+  margin-top: -10px;
+  margin-left: -10px;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  background:white;
+  overflow: hidden;
+  width: 270px;
+  height: 1100px;
+  font-size: 30px;
+  margin-left: -10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-300px);
+}
+
+#hamburger-logo,
+nav {
+  
+  transition: 0.7s;
+}
+
+#hamburger:checked ~ #hamburger-logo,
+#hamburger:checked ~ nav {
+  transform: translate(0);
+}
+
+nav a {
+  color: green;
+  text-decoration: none;
+  padding: 10px;
+}
+
+nav a:hover {
+  background: red;
+  width: 270px;
+}
+
+
+

@@ -1,0 +1,297 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.center {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+}
+
+.menu {
+        width: 100%;
+        height: fit-content;
+        box-sizing: border-box;
+        background: rgba(37, 38, 53, 0.889);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /*a changer pour mettre de photo*/
+.logo {
+        width: fit-content;
+        font-family: poppins;
+        font-size: 32px;
+        color: white;
+        font-weight: 600;
+        padding: 15px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /*faire disparaitre la coche activation du menu*/
+    
+#menu {
+        display: none;
+    }
+
+.logo label {
+        display: none;
+    }
+
+    .items {
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .item {
+        width: 100px;
+        padding: 10px 18px;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5mm;
+        font-family: poppins;
+        font-size: 16px;
+        color: white;
+        text-decoration: none;
+    }
+    
+    .item:hover {
+        background: rgba(100, 100, 100, 0.5);
+    }
+
+
+
+
+#title{
+font-size: 4.5rem; 
+background-color: rgb(255 255 255 / 30%);
+backdrop-filter: blur(10px);
+background-size: cover;
+}
+
+#title{
+    justify-content: center;
+    border-radius: 15px;
+    font-family: sans-serif;
+    text-align: center;
+    max-width: 100%;
+    padding: 20px 40px;
+    margin-bottom: 50px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    background: url(background.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+
+}
+
+.photo{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.photo img{
+width: 309px;
+height: 200px;
+object-fit: cover;
+}
+
+.partie{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px; 
+    gap: 27px;
+
+}
+
+.island{
+    width: 100%;
+    max-width: 400px; 
+    height: auto;
+    object-fit: cover; 
+    border-radius: 10px;
+
+}
+
+.history{
+    display: flex;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    object-fit: cover;
+    width: 500px;
+    height: 240px;
+    border: 5px solid #2a1208; /* bordure pour visualiser */
+    padding: 14px;
+    overflow-y: scroll;     /* barre de défilement verticale */
+    background-color: #ffebeb87;
+    box-sizing: border-box; /* inclut le padding dans la largeur/hauteur */
+}
+
+.ytb img{
+    height: 50px;
+    width: 50px;
+}
+
+.bloc1 img{
+    height: 47vh ;
+    width: 30vw ;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+.bloc2 img{
+    height: 30vh ;
+    width: 30vw ;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+.bloc3 img{
+    object-position: center;
+    object-fit: cover;
+    display: block;
+    height: 50vh ;
+    width: 29vw ;
+}
+
+.flyer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-top: 20px;
+    background-color: rgba(83, 246, 1, 0.07);
+    padding: 9px;
+    overflow: hidden;
+
+}
+
+.faune{
+    background-color: rgb(170 217 234);
+    font-size: 1.6rem;
+}
+.titres{
+display: flex;
+justify-content: center;
+border: 10px rgb(235, 232, 232) solid;
+padding: 15px;
+background-color:rgb(235, 232, 232);
+}
+
+.names{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(110, 58, 58);
+    
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+  /* Menu vertical en mobile */
+    .menu {
+        flex-direction: column;
+    }
+
+    .menu .logo{
+        width: 100%;
+    }
+
+    .menu .logo label {
+        display: block;
+        cursor: pointer;
+        position: relative;
+        width: 30px;
+        height: 30px;
+    }
+
+    .menu .logo label::before{
+        position: absolute;
+        content: "menu";
+        font-family: "Material Icons";
+        top: 0;
+        left: 0;
+        font-size: 30px;
+    }
+
+    .menu .items {
+        width: 100%;
+        flex-direction: column;
+        max-height: 0;
+        overflow: hidden;
+        transition: 0.5s ease-in-out;
+
+    }
+
+    .menu .item {
+        width: 100%;
+        padding: 15px;
+        border-radius: 0;
+        border-top: 0.5mm solid rgb(52, 53, 71);
+    }
+
+    /* Déploiement du menu si coché */
+    #menu:checked ~ .items {
+        max-height: 500px;
+    }
+
+    /*  Changement de l’icône hamburger → close */
+    #menu:checked ~ .logo::before {
+        content: "close";
+    }
+
+    #photo3, #photo2{
+        display: none;
+    }
+    .partie{
+        flex-direction:column;
+        align-items: center;
+    }
+
+    .island, .history{
+        flex: 0 0 100%;
+        max-width: 400px;
+    }
+
+    .flyer{
+        flex-direction:column;
+        align-items: center;
+    }
+
+    .faune, .blocimage2, .blocimage1{
+        flex: 500px;
+        max-width: 100%;
+        
+    }
+
+    .bloc3{
+        display: none;
+    }
+}

@@ -1,0 +1,89 @@
+h1 {
+        font-family: fantasy;
+        font-weight: bolder;
+        font-size: 1.3cm;
+        color:khaki;
+        border: 10px;
+        background-color: darkmagenta;
+        border-radius: 13px ;
+        position: relative;
+        z-index: 2 ;
+}
+
+.pp {padding-left: 140px;
+
+
+}
+.rectangle {
+        width  : 400px;
+        height : 500px;
+        background:linear-gradient(blue,rgb(227, 109, 221),khaki); 
+        border-radius: 13px;
+        margin-top: 60px;
+        opacity: 0.5;
+        position:absolute
+}
+
+
+.info-perso-titre {
+        font-size: 17px;
+        font-family: monospace;
+        color: darksalmon;
+        text-shadow: 5px 5px 7px #f115e6;
+        margin-left: 25px;
+        position: relative;
+        z-index: auto;
+
+        
+    }
+
+.info-perso {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: mediumvioletred;
+        font-size: 23px;
+        margin-bottom:100px;
+        position:relative;
+        z-index: auto;
+}
+
+
+.titre-obj
+.obj-background {
+        color: khaki;
+        font-family: monospace;
+        font-size: 25px;
+        text-shadow: 5px 5px 7px white;
+        position: relative;
+        margin-left: 500px;
+        margin-bottom: 500px;
+        z-index: auto;
+       
+
+}
+
+.mes-competence {
+        border: 10px;
+        background-color: #f115e6;
+        padding-left: 10px;
+        margin-right:530px;
+        
+
+}
+
+footer {padding-left: 450px;
+        border: 5px;
+        background-color:#e48cb0 ;
+        opacity: 0.5;
+        border-radius: 26px;
+        
+}
+
+html {  
+        background-image: url(image/image-fond-CV3.jpg);
+        background-size: cover;
+        position: absolute;
+        z-index:0;
+}
+
+
+
